@@ -1,0 +1,36 @@
+# Ignorar entornos virtuales
+.venv/
+venv/
+
+# Ignorar archivos compilados y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Archivos de salida (Parquet, resultados)
+*.parquet
+cleaned.parquet
+results_*.txt
+
+# Variables de entorno y credenciales
+.env
+.env.local
+
+# Drivers y jars descargados
+*.jar
+
+# IDEs y editores
+.vscode/
+.idea/
+
+# S.O. y otros
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos y logs
+*.zip
+*.tar.gz
+*.log
