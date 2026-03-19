@@ -106,8 +106,3 @@ save_pandas_df_to_postgres(df, 'postgresql+psycopg2://postgres:TuClave@localhost
 - Cambiar separador CSV en `src/etl.py` (línea con `csv(path)`): añade `.option("sep",";")` si tu CSV usa `;`.
 - Cambiar nombres de columna en `src/cleaning.py` si tu CSV usa otros nombres (buscar usos de `precio`, `marca`, `concesionario`, `cliente`).
 
----
-
-Si quieres, aplico ahora:
-- A) Crear `README_exam.md` con los comandos exactos que uses en tu entrega, o
-- B) Ejecutar el pipeline aquí con `--price-policy abs` y volcar resultados a `results_pyspark.txt` y `results_pandas.txt`.

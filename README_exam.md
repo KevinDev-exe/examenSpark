@@ -85,6 +85,3 @@ git archive -o examen_entrega.zip HEAD
 - No incluyas credenciales en el repositorio. Si usas Postgres, incluye `.env.example` y describe cómo rellenar variables.
 - Si el evaluador necesita reproducir, indícale los comandos de los pasos 1-3.
 
----
-
-Si quieres, ejecuto ahora los comandos 2 y 3 en este entorno para generar `results_pyspark.txt` y `results_pandas.txt`. Responde Sí y lo ejecuto (esto usará el CSV incluido en el repo). 
